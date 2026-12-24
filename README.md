@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00D9FF&height=200&section=header&text=RISHU%20KUMAR&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Designer%20%7C%20Tech%20Enthusiast&descAlignY=55&descSize=18"/>
 </p>
 
-<h3 align="center">Building ideas into reality with code 🚀</h3>
+<h3 align="center">Building ideas into reality with code </h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=B.Tech+CSE+Student;Web+Developer;Python+%26+C%2B%2B+Learner;Graphic+Designer;Always+Learning+%26+Building"/>
